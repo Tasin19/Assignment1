@@ -218,3 +218,28 @@ nav .menu a:hover{
     align-items: center;
     gap: 7px;
 }
+.ready{
+    padding: 2px 120px 120px;
+    height: 506px;
+}
+.ready-container{
+    flex-direction: column;
+    border-radius: 12px;
+    padding: 80px 40px;
+    width: 1360px;
+    height: 384px;
+    background: #f7f6f2;
+    gap: 20px;
+}
+.ready-container h2{
+    color: #001931FF;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.ready-container p{
+    color: #627382FF;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+}
